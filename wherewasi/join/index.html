@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex">
-<title>Join a game · Where Was I</title>
+<title>Join a game · PinPast</title>
 <meta name="description" content="An invite to guess where our photos were taken.">
-<meta property="og:title" content="Join my game · Where Was I">
+<meta property="og:title" content="Join my game · PinPast">
 <meta property="og:description" content="Guess where our photos were taken. Tap to open the app.">
 <style>
   :root {
@@ -50,7 +50,7 @@
 </head>
 <body>
 <main id="page">
-  <div class="app"><span class="pin" aria-hidden="true"></span><span>Where Was I</span></div>
+  <div class="app"><span class="pin" aria-hidden="true"></span><span>PinPast</span></div>
   <h1 id="title">You are invited to a game</h1>
   <p class="lead" id="lead">Guess where our photos were taken.</p>
   <div class="card">
@@ -58,7 +58,7 @@
     <div class="code" id="code" aria-live="polite"></div>
     <button class="copy" id="copy" type="button">Copy code</button>
   </div>
-  <a class="open" id="open" href="wherewasi://">Open in Where Was I</a>
+  <a class="open" id="open" href="wherewasi://">Open in PinPast</a>
   <div class="help">
     <p id="manual">If nothing happens, open the app, tap Play with friends and type the code.</p>
     <p id="noApp">No app yet? It is still in testing: ask whoever sent you this for an invite.</p>
@@ -67,12 +67,12 @@
 <script>
 (function () {
   var T = {
-    en: { title: 'You are invited to a game', lead: 'Guess where our photos were taken.', codeLabel: 'Invite code', copy: 'Copy code', copied: 'Copied', open: 'Open in Where Was I', button: 'Play with friends', manual: 'If nothing happens, open the app, tap {b} and type the code.', noApp: 'No app yet? It is still in testing: ask whoever sent you this for an invite.', bad: 'This invite link is incomplete. Ask for the code instead.' },
-    es: { title: 'Te invitaron a una partida', lead: 'Adivina dónde tomamos nuestras fotos.', codeLabel: 'Código de invitación', copy: 'Copiar código', copied: 'Copiado', open: 'Abrir en Where Was I', button: 'Jugar con amigos', manual: 'Si no pasa nada, abre la app, toca {b} y escribe el código.', noApp: '¿Aún no tienes la app? Está en pruebas: pídele una invitación a quien te mandó esto.', bad: 'Este enlace de invitación está incompleto. Pide el código.' },
-    pt: { title: 'Você foi convidado para uma partida', lead: 'Adivinhe onde nossas fotos foram tiradas.', codeLabel: 'Código do convite', copy: 'Copiar código', copied: 'Copiado', open: 'Abrir no Where Was I', button: 'Jogar com amigos', manual: 'Se nada acontecer, abra o app, toque em {b} e digite o código.', noApp: 'Ainda não tem o app? Ele está em testes: peça um convite a quem te mandou isto.', bad: 'Este link de convite está incompleto. Peça o código.' },
-    fr: { title: 'Tu es invité à une partie', lead: 'Devine où nos photos ont été prises.', codeLabel: 'Code d’invitation', copy: 'Copier le code', copied: 'Copié', open: 'Ouvrir dans Where Was I', button: 'Jouer entre amis', manual: 'Si rien ne se passe, ouvre l’app, touche {b} et saisis le code.', noApp: 'Pas encore l’app ? Elle est en test : demande une invitation à la personne qui t’a envoyé ceci.', bad: 'Ce lien d’invitation est incomplet. Demande le code.' },
-    it: { title: 'Sei invitato a una partita', lead: 'Indovina dove sono state scattate le nostre foto.', codeLabel: 'Codice di invito', copy: 'Copia il codice', copied: 'Copiato', open: 'Apri in Where Was I', button: 'Gioca con gli amici', manual: 'Se non succede niente, apri l’app, tocca {b} e inserisci il codice.', noApp: 'Non hai ancora l’app? È in fase di test: chiedi un invito a chi ti ha mandato questo.', bad: 'Questo link di invito è incompleto. Chiedi il codice.' },
-    de: { title: 'Du bist zu einem Spiel eingeladen', lead: 'Rate, wo unsere Fotos entstanden sind.', codeLabel: 'Einladungscode', copy: 'Code kopieren', copied: 'Kopiert', open: 'In Where Was I öffnen', button: 'Mit Freunden spielen', manual: 'Passiert nichts? Öffne die App, tippe auf „{b}“ und gib den Code ein.', noApp: 'Noch keine App? Sie ist noch im Test: Bitte die Person, die dir das geschickt hat, um eine Einladung.', bad: 'Dieser Einladungslink ist unvollständig. Frag nach dem Code.' }
+    en: { title: 'You are invited to a game', lead: 'Guess where our photos were taken.', codeLabel: 'Invite code', copy: 'Copy code', copied: 'Copied', open: 'Open in PinPast', button: 'Play with friends', manual: 'If nothing happens, open the app, tap {b} and type the code.', noApp: 'No app yet? It is still in testing: ask whoever sent you this for an invite.', bad: 'This invite link is incomplete. Ask for the code instead.' },
+    es: { title: 'Te invitaron a una partida', lead: 'Adivina dónde tomamos nuestras fotos.', codeLabel: 'Código de invitación', copy: 'Copiar código', copied: 'Copiado', open: 'Abrir en PinPast', button: 'Jugar con amigos', manual: 'Si no pasa nada, abre la app, toca {b} y escribe el código.', noApp: '¿Aún no tienes la app? Está en pruebas: pídele una invitación a quien te mandó esto.', bad: 'Este enlace de invitación está incompleto. Pide el código.' },
+    pt: { title: 'Você foi convidado para uma partida', lead: 'Adivinhe onde nossas fotos foram tiradas.', codeLabel: 'Código do convite', copy: 'Copiar código', copied: 'Copiado', open: 'Abrir no PinPast', button: 'Jogar com amigos', manual: 'Se nada acontecer, abra o app, toque em {b} e digite o código.', noApp: 'Ainda não tem o app? Ele está em testes: peça um convite a quem te mandou isto.', bad: 'Este link de convite está incompleto. Peça o código.' },
+    fr: { title: 'Tu es invité à une partie', lead: 'Devine où nos photos ont été prises.', codeLabel: 'Code d’invitation', copy: 'Copier le code', copied: 'Copié', open: 'Ouvrir dans PinPast', button: 'Jouer entre amis', manual: 'Si rien ne se passe, ouvre l’app, touche {b} et saisis le code.', noApp: 'Pas encore l’app ? Elle est en test : demande une invitation à la personne qui t’a envoyé ceci.', bad: 'Ce lien d’invitation est incomplet. Demande le code.' },
+    it: { title: 'Sei invitato a una partita', lead: 'Indovina dove sono state scattate le nostre foto.', codeLabel: 'Codice di invito', copy: 'Copia il codice', copied: 'Copiato', open: 'Apri in PinPast', button: 'Gioca con gli amici', manual: 'Se non succede niente, apri l’app, tocca {b} e inserisci il codice.', noApp: 'Non hai ancora l’app? È in fase di test: chiedi un invito a chi ti ha mandato questo.', bad: 'Questo link di invito è incompleto. Chiedi il codice.' },
+    de: { title: 'Du bist zu einem Spiel eingeladen', lead: 'Rate, wo unsere Fotos entstanden sind.', codeLabel: 'Einladungscode', copy: 'Code kopieren', copied: 'Kopiert', open: 'In PinPast öffnen', button: 'Mit Freunden spielen', manual: 'Passiert nichts? Öffne die App, tippe auf „{b}“ und gib den Code ein.', noApp: 'Noch keine App? Sie ist noch im Test: Bitte die Person, die dir das geschickt hat, um eine Einladung.', bad: 'Dieser Einladungslink ist unvollständig. Frag nach dem Code.' }
   };
   var langs = (navigator.languages || [navigator.language || 'en']).map(function (l) { return String(l).slice(0, 2).toLowerCase(); });
   var lang = 'en';
@@ -90,7 +90,7 @@
   $('open').textContent = t.open;
   $('manual').textContent = t.manual.replace('{b}', t.button);
   $('noApp').textContent = t.noApp;
-  document.title = t.title + ' · Where Was I';
+  document.title = t.title + ' · PinPast';
   if (!ok) { $('page').className = 'bad'; return; }
   $('code').textContent = raw;
   $('open').href = 'wherewasi://join/' + raw;
