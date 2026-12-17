@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Q[Art] — Press kit / Kit de prensa</title>
+<meta name="description" content="Q[Art] turns any QR code into a public-domain painting. Press kit: facts, story, screenshots and icons.">
+<meta property="og:title" content="Q[Art] — Press kit">
+<meta property="og:description" content="An iPhone app that turns any QR code into a public-domain painting.">
+<meta property="og:image" content="https://jpgomayarge.github.io/legal/qart/press/img/og.jpg">
+<meta property="og:type" content="website">
+<style>
+  :root {
+    --bg: #0C0B0F; --card: #16141C; --line: #2A2632;
+    --text: #F3EFE6; --dim: #A9A4B0; --faint: #6E6A78;
+    --gold: #C9A24B; --gold-soft: #E4CE97;
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--bg); }
+  body {
+    margin: 0; color: var(--text); background: var(--bg);
+    font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  a { color: var(--gold-soft); }
+  .serif { font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; }
+  .hero { width: 100%; aspect-ratio: 21 / 9; object-fit: cover; display: block; max-height: 460px; }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 0 22px; }
+  header.top {
+    display: flex; align-items: center; gap: 18px; margin: -56px 0 8px; position: relative;
+  }
+  header.top img { width: 112px; height: 112px; border-radius: 25px; box-shadow: 0 10px 30px rgba(0,0,0,.55); border: 1px solid var(--line); }
+  header.top .t { padding-top: 56px; }
+  h1 { font-size: 2.3rem; line-height: 1.1; margin: 0; letter-spacing: .01em; }
+  .kicker { color: var(--gold); letter-spacing: .28em; font-size: .72rem; font-weight: 700; text-transform: uppercase; }
+  .lang { position: absolute; right: 0; top: 64px; display: flex; gap: 6px; }
+  .lang button {
+    background: transparent; color: var(--dim); border: 1px solid var(--line); border-radius: 999px;
+    padding: 5px 14px; font: inherit; font-size: .85rem; cursor: pointer;
+  }
+  .lang button.on { color: var(--bg); background: var(--gold); border-color: var(--gold); font-weight: 700; }
+  .lede { font-size: 1.25rem; line-height: 1.5; color: var(--text); margin: 26px 0 10px; }
+  .cta { display: inline-block; margin: 12px 12px 0 0; padding: 11px 20px; border-radius: 999px; font-weight: 700; text-decoration: none; }
+  .cta.gold { background: var(--gold); color: var(--bg); }
+  .cta.ghost { border: 1px solid var(--line); color: var(--text); }
+  h2 { font-size: 1.45rem; margin: 54px 0 14px; }
+  h2 small { display: block; color: var(--gold); letter-spacing: .24em; font-size: .68rem; font-weight: 700; text-transform: uppercase; margin-bottom: 4px; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  .facts { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; }
+  .facts div { background: var(--card); padding: 12px 16px; }
+  .facts b { display: block; color: var(--faint); font-size: .72rem; letter-spacing: .14em; text-transform: uppercase; font-weight: 700; }
+  .copy { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px 20px; position: relative; }
+  .copy p { margin: 0 0 .8em; } .copy p:last-child { margin: 0; }
+  .copy .copybtn {
+    position: absolute; top: 10px; right: 10px; background: transparent; color: var(--dim);
+    border: 1px solid var(--line); border-radius: 8px; font: inherit; font-size: .78rem; padding: 3px 10px; cursor: pointer;
+  }
+  ul.feat { padding-left: 1.1rem; } ul.feat li { margin: .45rem 0; } ul.feat b { color: var(--gold-soft); }
+  blockquote { margin: 18px 0; padding: 4px 0 4px 18px; border-left: 3px solid var(--gold); font-size: 1.15rem; color: var(--text); }
+  .shots { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 14px; }
+  .shots a { display: block; } .shots img { width: 100%; border-radius: 14px; border: 1px solid var(--line); display: block; }
+  .shots span { display: block; color: var(--faint); font-size: .8rem; margin-top: 6px; }
+  .icons { display: flex; flex-wrap: wrap; gap: 14px; }
+  .icons img { width: 88px; height: 88px; border-radius: 20px; border: 1px solid var(--line); }
+  .note { color: var(--dim); font-size: .92rem; }
+  footer { margin: 70px 0 50px; padding-top: 22px; border-top: 1px solid var(--line); color: var(--faint); font-size: .9rem; }
+  @media (max-width: 640px) {
+    h1 { font-size: 1.8rem; }
+    header.top img { width: 84px; height: 84px; border-radius: 19px; }
+    .lang { position: static; margin-top: 14px; }
+    header.top { flex-wrap: wrap; }
+    .facts { grid-template-columns: 1fr; }
+  }
+  [data-lang] { display: none; }
+  body.es [data-lang="es"], body.en [data-lang="en"] { display: revert; }
+</style>
+</head>
+<body class="es">
+
+<img class="hero" src="img/hero.jpg" alt="A QR code dissolving into The Great Wave off Kanagawa, in pixels">
+
+<div class="wrap">
+
+<header class="top">
+  <img src="img/icon-512.png" alt="Q[Art] app icon">
+  <div class="t">
+    <div class="kicker">Press kit · Kit de prensa</div>
+    <h1 class="serif">Q[Art]</h1>
+  </div>
+  <div class="lang">
+    <button type="button" data-set="es">Español</button>
+    <button type="button" data-set="en">English</button>
+  </div>
+</header>
+
+<!-- ============================== ESPAÑOL ============================== -->
+<section data-lang="es">
+
+<p class="lede serif">Una app para iPhone que convierte cualquier código QR en una pintura de dominio público.</p>
+<p>Cada código distinto entrega una obra: la Mona Lisa, <i>La noche estrellada</i>, un paisaje de José María Velasco. Q[Art] nunca abre el enlace del código. Lo lee como texto, decide qué pintura darte y lo descarta.</p>
+<a class="cta gold" href="https://apps.apple.com/app/id6793708376">Ver en la App Store</a>
+<a class="cta ghost" href="Q-Art-press-kit.zip">Descargar kit (ZIP, 15 MB)</a>
+
+<h2 class="serif"><small>Datos</small>En corto</h2>
+<div class="facts">
+  <div><b>Desarrollador</b>Juan Pablo Gómez Ayala, Ciudad de México</div>
+  <div><b>Lanzamiento</b>12 de diciembre de 2026</div>
+  <div><b>Plataforma</b>iPhone, iOS 16.4 o posterior</div>
+  <div><b>Precio</b>Gratis. Compras opcionales: 1 encargo (0.99 USD) y 4 encargos (2.99 USD), o su equivalente local</div>
+  <div><b>Privacidad</b>Sin cuenta, sin anuncios, sin rastreo. No recopila datos</div>
+  <div><b>Idiomas</b>Español, inglés, francés, italiano, portugués y alemán</div>
+  <div><b>Contenido</b>300 pinturas de dominio público en 6 colecciones, de seis siglos y todos los continentes</div>
+  <div><b>Contacto</b><a href="mailto:jpgmzyl@icloud.com">jpgmzyl@icloud.com</a></div>
+</div>
+
+<h2 class="serif"><small>Para citar</small>Descripción breve</h2>
+<div class="copy" id="es-short">
+  <button class="copybtn" data-copy="es-short">Copiar</button>
+  <p>Q[Art] es una app gratuita para iPhone que convierte cualquier código QR en una pintura de dominio público. Cada código distinto entrega una de 300 obras, de la Mona Lisa a la pintura mexicana del siglo XIX, con su historia escrita en seis idiomas. La app nunca abre el enlace del código: lo lee como texto y lo descarta.</p>
+</div>
+
+<h2 class="serif"><small>Más largo</small>Descripción completa</h2>
+<div class="copy" id="es-long">
+  <button class="copybtn" data-copy="es-long">Copiar</button>
+  <p>Los códigos QR están en todas partes: en el menú del restaurante, en un cartel, en el parquímetro. Q[Art] trata cada uno como una puerta a una pintura. Apuntas la cámara, la app lee el código y te entrega una obra de su catálogo de 300 pinturas de dominio público, repartidas en seis colecciones que van del Renacimiento a las vanguardias.</p>
+  <p>Las obras famosas son las más raras: la Mona Lisa, <i>La noche estrellada</i> y <i>La joven de la perla</i> están ahí, pero hay que cazarlas. Dieciocho piezas no salen al azar: solo responden a un código concreto, en algún lugar del mundo, y la app da pistas que las insinúan sin resolverlas.</p>
+  <p>Lo que encuentras se cuelga en tu propio museo: salas que puedes decorar, marcos para cada cuadro y la posibilidad de ver cualquier obra en tu pared, a tamaño real, con realidad aumentada. Cada pintura trae su ficha: quién la pintó, por qué, qué pasaba alrededor y en qué museo cuelga hoy.</p>
+  <p>Q[Art] no pide cuenta, no tiene anuncios y no recopila datos. Las pinturas viajan dentro de la app, así que funciona sin conexión.</p>
+</div>
+
+<h2 class="serif"><small>La app</small>Qué hace</h2>
+<ul class="feat">
+  <li><b>Cualquier QR es una obra.</b> Cada código distinto da una pintura. El mismo código, más tarde, puede dar otra.</li>
+  <li><b>300 pinturas de dominio público.</b> Seis colecciones, seis siglos, todos los continentes. Las imágenes son de las obras reales, no generadas por IA.</li>
+  <li><b>Arte mexicano.</b> Incluye obras de José María Velasco, Saturnino Herrán, Hermenegildo Bustos, Julio Ruelas, Juan Cordero, José Agustín Arrieta, Félix Parra y Leandro Izaguirre.</li>
+  <li><b>18 piezas escondidas.</b> Solo aparecen ante un código específico en algún lugar del mundo.</li>
+  <li><b>Tu propio museo.</b> Salas, marcos y realidad aumentada para ver cada obra en tu pared, a tamaño real.</li>
+  <li><b>Cada obra con su historia.</b> Fichas escritas a mano en seis idiomas, con artista, movimiento, técnica y museo.</li>
+  <li><b>Regalar obras.</b> Los duplicados se regalan mostrando un código en la pantalla.</li>
+  <li><b>Nunca abre un código.</b> Solo guarda una huella irreversible del texto para reconocer un código repetido.</li>
+</ul>
+
+<h2 class="serif"><small>Detrás de la app</small>La historia</h2>
+<p>Juan Pablo Gómez Ayala es un desarrollador independiente de la Ciudad de México. Hizo Q[Art] solo, sin equipo ni inversión, entre agosto y diciembre de 2026, trabajando con Claude, la IA de Anthropic, en el código, el diseño y los textos.</p>
+<p>La idea junta dos cosas que ya están en todas partes: los códigos QR, que vemos todos los días sin pensar, y el arte de dominio público, que es de todos pero pocas veces nos encuentra. Q[Art] hace que una pintura aparezca donde no la esperabas.</p>
+<blockquote class="serif">“Quería esparcir el amor por el arte: que una obra maestra te encuentre en el menú de un restaurante o en un parquímetro.”<br><span class="note">— Juan Pablo Gómez Ayala</span></blockquote>
+
+<h2 class="serif"><small>Imágenes</small>Capturas</h2>
+<p class="note">Haz clic en una captura para abrirla. Todas, en resolución completa, están en el <a href="Q-Art-press-kit.zip">ZIP</a>.</p>
+<div class="shots">
+  <a href="img/01-scanner.jpg"><img src="img/01-scanner.jpg" alt="Escáner"><span>Escáner</span></a>
+  <a href="img/02-reveal.jpg"><img src="img/02-reveal.jpg" alt="Revelado"><span>Revelado</span></a>
+  <a href="img/03-ar-wall.jpg"><img src="img/03-ar-wall.jpg" alt="Realidad aumentada"><span>Realidad aumentada</span></a>
+  <a href="img/04-collection.jpg"><img src="img/04-collection.jpg" alt="Colección"><span>Colección</span></a>
+  <a href="img/05-my-room.jpg"><img src="img/05-my-room.jpg" alt="Mi sala"><span>Mi sala</span></a>
+  <a href="img/06-artwork.jpg"><img src="img/06-artwork.jpg" alt="Ficha de la obra"><span>Ficha de la obra</span></a>
+  <a href="img/07-story.jpg"><img src="img/07-story.jpg" alt="Historia"><span>Historia</span></a>
+</div>
+
+<h2 class="serif"><small>Imágenes</small>Íconos</h2>
+<p class="note">El ícono de la app y seis íconos alternativos que se desbloquean al encontrar las obras únicas.</p>
+<div class="icons">
+  <img src="img/icon-512.png" alt="Ícono de Q[Art]">
+  <img src="img/alt-gioconda.png" alt="Ícono alternativo: Mona Lisa">
+  <img src="img/alt-noche.png" alt="Ícono alternativo: La noche estrellada">
+  <img src="img/alt-libertad.png" alt="Ícono alternativo: La libertad guiando al pueblo">
+  <img src="img/alt-caminante.png" alt="Ícono alternativo: El caminante sobre el mar de nubes">
+  <img src="img/alt-adele.png" alt="Ícono alternativo: Retrato de Adele Bloch-Bauer I">
+  <img src="img/alt-ola.png" alt="Ícono alternativo: La gran ola de Kanagawa">
+</div>
+
+<h2 class="serif"><small>Contacto</small>Escríbeme</h2>
+<p>Para entrevistas, preguntas o encargos de prueba: <a href="mailto:jpgmzyl@icloud.com">jpgmzyl@icloud.com</a>.</p>
+<p class="note">Las capturas, los íconos y los textos de esta página pueden usarse libremente para hablar de Q[Art]. Las pinturas son de dominio público.</p>
+
+</section>
+
+<!-- ============================== ENGLISH ============================== -->
+<section data-lang="en">
+
+<p class="lede serif">An iPhone app that turns any QR code into a public-domain painting.</p>
+<p>Every distinct code yields a work of art: the Mona Lisa, <i>The Starry Night</i>, a Mexican landscape by José María Velasco. Q[Art] never opens the code's link. It reads the code as text, decides which painting to give you, and discards it.</p>
+<a class="cta gold" href="https://apps.apple.com/app/id6793708376">View on the App Store</a>
+<a class="cta ghost" href="Q-Art-press-kit.zip">Download press kit (ZIP, 15 MB)</a>
+
+<h2 class="serif"><small>Facts</small>At a glance</h2>
+<div class="facts">
+  <div><b>Developer</b>Juan Pablo Gómez Ayala, Mexico City</div>
+  <div><b>Release</b>December 12, 2026</div>
+  <div><b>Platform</b>iPhone, iOS 16.4 or later</div>
+  <div><b>Price</b>Free. Optional purchases: 1 commission (US$0.99) and 4 commissions (US$2.99), or local equivalent</div>
+  <div><b>Privacy</b>No account, no ads, no tracking. No data collected</div>
+  <div><b>Languages</b>English, Spanish, French, Italian, Portuguese and German</div>
+  <div><b>Content</b>300 public-domain paintings in 6 collections, spanning six centuries and every continent</div>
+  <div><b>Contact</b><a href="mailto:jpgmzyl@icloud.com">jpgmzyl@icloud.com</a></div>
+</div>
+
+<h2 class="serif"><small>To quote</small>Short description</h2>
+<div class="copy" id="en-short">
+  <button class="copybtn" data-copy="en-short">Copy</button>
+  <p>Q[Art] is a free iPhone app that turns any QR code into a public-domain painting. Every distinct code yields one of 300 works, from the Mona Lisa to 19th-century Mexican painting, each with its story written in six languages. The app never opens the code's link: it reads it as text and throws it away.</p>
+</div>
+
+<h2 class="serif"><small>Longer</small>Full description</h2>
+<div class="copy" id="en-long">
+  <button class="copybtn" data-copy="en-long">Copy</button>
+  <p>QR codes are everywhere: on restaurant menus, posters, parking meters. Q[Art] treats each one as a door to a painting. Point the camera, the app reads the code, and it hands you a work from its catalog of 300 public-domain paintings, sorted into six collections from the Renaissance to the avant-garde.</p>
+  <p>The famous works are the rare ones: the Mona Lisa, <i>The Starry Night</i> and <i>Girl with a Pearl Earring</i> are all in there, but you have to hunt them. Eighteen pieces never come up at random: they answer only to one specific code, somewhere in the world, and the app offers clues that point at them without giving them away.</p>
+  <p>What you find hangs in your own museum: rooms you can restyle, a frame for every piece, and the option to see any painting on your wall at real size in augmented reality. Every painting comes with its card: who painted it and why, what was happening around it, and which museum holds it today.</p>
+  <p>Q[Art] needs no account, shows no ads and collects no data. The paintings travel inside the app, so it works offline.</p>
+</div>
+
+<h2 class="serif"><small>The app</small>What it does</h2>
+<ul class="feat">
+  <li><b>Any QR code is a painting.</b> Every distinct code yields a work. The same code, later on, can yield another.</li>
+  <li><b>300 public-domain paintings.</b> Six collections, six centuries, every continent. The images are of the real works, not AI-generated.</li>
+  <li><b>Mexican art.</b> Includes works by José María Velasco, Saturnino Herrán, Hermenegildo Bustos, Julio Ruelas, Juan Cordero, José Agustín Arrieta, Félix Parra and Leandro Izaguirre.</li>
+  <li><b>18 hidden pieces.</b> They appear only for one specific code, somewhere in the world.</li>
+  <li><b>Your own museum.</b> Rooms, frames, and augmented reality to see each work on your wall at real size.</li>
+  <li><b>Every work has its story.</b> Hand-written cards in six languages, with artist, movement, technique and museum.</li>
+  <li><b>Gift a painting.</b> Duplicates can be given away by showing a code on the screen.</li>
+  <li><b>It never opens a code.</b> It keeps only a one-way fingerprint of the text, to recognize a code it has seen before.</li>
+</ul>
+
+<h2 class="serif"><small>Behind the app</small>The story</h2>
+<p>Juan Pablo Gómez Ayala is an independent developer in Mexico City. He built Q[Art] alone, with no team and no funding, between August and December 2026, working with Claude, Anthropic's AI, on the code, the design and the writing.</p>
+<p>The idea brings together two things that are already everywhere: QR codes, which we see every day without thinking, and public-domain art, which belongs to everyone but rarely finds us. Q[Art] makes a painting show up where you did not expect one.</p>
+<blockquote class="serif">“I wanted to spread the love of art: to let a masterpiece find you on a restaurant menu or a parking meter.”<br><span class="note">— Juan Pablo Gómez Ayala</span></blockquote>
+
+<h2 class="serif"><small>Images</small>Screenshots</h2>
+<p class="note">Click a screenshot to open it. All of them, at full resolution, are in the <a href="Q-Art-press-kit.zip">ZIP</a>.</p>
+<div class="shots">
+  <a href="img/01-scanner.jpg"><img src="img/01-scanner.jpg" alt="Scanner"><span>Scanner</span></a>
+  <a href="img/02-reveal.jpg"><img src="img/02-reveal.jpg" alt="Reveal"><span>Reveal</span></a>
+  <a href="img/03-ar-wall.jpg"><img src="img/03-ar-wall.jpg" alt="Augmented reality"><span>Augmented reality</span></a>
+  <a href="img/04-collection.jpg"><img src="img/04-collection.jpg" alt="Collection"><span>Collection</span></a>
+  <a href="img/05-my-room.jpg"><img src="img/05-my-room.jpg" alt="My Room"><span>My Room</span></a>
+  <a href="img/06-artwork.jpg"><img src="img/06-artwork.jpg" alt="Artwork card"><span>Artwork card</span></a>
+  <a href="img/07-story.jpg"><img src="img/07-story.jpg" alt="Story"><span>Story</span></a>
+</div>
+
+<h2 class="serif"><small>Images</small>Icons</h2>
+<p class="note">The app icon and six alternate icons, unlocked by finding the unique pieces.</p>
+<div class="icons">
+  <img src="img/icon-512.png" alt="Q[Art] icon">
+  <img src="img/alt-gioconda.png" alt="Alternate icon: Mona Lisa">
+  <img src="img/alt-noche.png" alt="Alternate icon: The Starry Night">
+  <img src="img/alt-libertad.png" alt="Alternate icon: Liberty Leading the People">
+  <img src="img/alt-caminante.png" alt="Alternate icon: Wanderer above the Sea of Fog">
+  <img src="img/alt-adele.png" alt="Alternate icon: Portrait of Adele Bloch-Bauer I">
+  <img src="img/alt-ola.png" alt="Alternate icon: The Great Wave off Kanagawa">
+</div>
+
+<h2 class="serif"><small>Contact</small>Get in touch</h2>
+<p>For interviews, questions or test commissions: <a href="mailto:jpgmzyl@icloud.com">jpgmzyl@icloud.com</a>.</p>
+<p class="note">The screenshots, icons and text on this page may be used freely to write about Q[Art]. The paintings are in the public domain.</p>
+
+</section>
+
+<footer>
+  Q[Art] · © 2026 Juan Pablo Gómez Ayala ·
+  <a href="https://apps.apple.com/app/id6793708376">App Store</a> ·
+  <a href="../">Privacy / Privacidad</a>
+</footer>
+
+</div>
+
+<script>
+  (function () {
+    var body = document.body;
+    function set(l) {
+      body.className = l;
+      document.documentElement.lang = l;
+      document.querySelectorAll('.lang button').forEach(function (b) {
+        b.classList.toggle('on', b.getAttribute('data-set') === l);
+      });
+      try { history.replaceState(null, '', '#' + l); } catch (e) {}
+    }
+    var initial = (location.hash || '').slice(1);
+    if (initial !== 'es' && initial !== 'en') {
+      initial = (navigator.language || 'en').toLowerCase().indexOf('es') === 0 ? 'es' : 'en';
+    }
+    set(initial);
+    document.querySelectorAll('.lang button').forEach(function (b) {
+      b.addEventListener('click', function () { set(b.getAttribute('data-set')); });
+    });
+    document.querySelectorAll('.copybtn').forEach(function (b) {
+      b.addEventListener('click', function () {
+        var box = document.getElementById(b.getAttribute('data-copy'));
+        var text = Array.prototype.map.call(box.querySelectorAll('p'), function (p) { return p.innerText; }).join('\n\n');
+        var done = function () { var t = b.textContent; b.textContent = body.className === 'es' ? 'Copiado' : 'Copied'; setTimeout(function () { b.textContent = t; }, 1400); };
+        if (navigator.clipboard) navigator.clipboard.writeText(text).then(done, function () {});
+      });
+    });
+  })();
+</script>
+</body>
+</html>
